@@ -1,0 +1,133 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\Desktop\\Srijal_BSc_CSIT\\6th Sem\\NET Centric Computing\\VedasStudent\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3D06B253-6064-4E8F-9F62-D1F1B38BE14E}|VedasStudent\\VedasStudent.csproj|c:\\users\\dell\\desktop\\srijal_bsc_csit\\6th sem\\net centric computing\\vedasstudent\\vedasstudent\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D06B253-6064-4E8F-9F62-D1F1B38BE14E}|VedasStudent\\VedasStudent.csproj|solutionrelative:vedasstudent\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D06B253-6064-4E8F-9F62-D1F1B38BE14E}|VedasStudent\\VedasStudent.csproj|c:\\users\\dell\\desktop\\srijal_bsc_csit\\6th sem\\net centric computing\\vedasstudent\\vedasstudent\\views\\students\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D06B253-6064-4E8F-9F62-D1F1B38BE14E}|VedasStudent\\VedasStudent.csproj|solutionrelative:vedasstudent\\views\\students\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D06B253-6064-4E8F-9F62-D1F1B38BE14E}|VedasStudent\\VedasStudent.csproj|c:\\users\\dell\\desktop\\srijal_bsc_csit\\6th sem\\net centric computing\\vedasstudent\\vedasstudent\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D06B253-6064-4E8F-9F62-D1F1B38BE14E}|VedasStudent\\VedasStudent.csproj|solutionrelative:vedasstudent\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D06B253-6064-4E8F-9F62-D1F1B38BE14E}|VedasStudent\\VedasStudent.csproj|c:\\users\\dell\\desktop\\srijal_bsc_csit\\6th sem\\net centric computing\\vedasstudent\\vedasstudent\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3D06B253-6064-4E8F-9F62-D1F1B38BE14E}|VedasStudent\\VedasStudent.csproj|solutionrelative:vedasstudent\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D06B253-6064-4E8F-9F62-D1F1B38BE14E}|VedasStudent\\VedasStudent.csproj|c:\\users\\dell\\desktop\\srijal_bsc_csit\\6th sem\\net centric computing\\vedasstudent\\vedasstudent\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D06B253-6064-4E8F-9F62-D1F1B38BE14E}|VedasStudent\\VedasStudent.csproj|solutionrelative:vedasstudent\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D06B253-6064-4E8F-9F62-D1F1B38BE14E}|VedasStudent\\VedasStudent.csproj|c:\\users\\dell\\desktop\\srijal_bsc_csit\\6th sem\\net centric computing\\vedasstudent\\vedasstudent\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D06B253-6064-4E8F-9F62-D1F1B38BE14E}|VedasStudent\\VedasStudent.csproj|solutionrelative:vedasstudent\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D06B253-6064-4E8F-9F62-D1F1B38BE14E}|VedasStudent\\VedasStudent.csproj|c:\\users\\dell\\desktop\\srijal_bsc_csit\\6th sem\\net centric computing\\vedasstudent\\vedasstudent\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D06B253-6064-4E8F-9F62-D1F1B38BE14E}|VedasStudent\\VedasStudent.csproj|solutionrelative:vedasstudent\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\Srijal_BSc_CSIT\\6th Sem\\NET Centric Computing\\VedasStudent\\VedasStudent\\Views\\Students\\Create.cshtml",
+              "RelativeDocumentMoniker": "VedasStudent\\Views\\Students\\Create.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\Srijal_BSc_CSIT\\6th Sem\\NET Centric Computing\\VedasStudent\\VedasStudent\\Views\\Students\\Create.cshtml",
+              "RelativeToolTip": "VedasStudent\\Views\\Students\\Create.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAABEAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-08T03:48:59.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StudentsController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\Srijal_BSc_CSIT\\6th Sem\\NET Centric Computing\\VedasStudent\\VedasStudent\\Controllers\\StudentsController.cs",
+              "RelativeDocumentMoniker": "VedasStudent\\Controllers\\StudentsController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\Srijal_BSc_CSIT\\6th Sem\\NET Centric Computing\\VedasStudent\\VedasStudent\\Controllers\\StudentsController.cs",
+              "RelativeToolTip": "VedasStudent\\Controllers\\StudentsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T03:47:27.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\Srijal_BSc_CSIT\\6th Sem\\NET Centric Computing\\VedasStudent\\VedasStudent\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "VedasStudent\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\Srijal_BSc_CSIT\\6th Sem\\NET Centric Computing\\VedasStudent\\VedasStudent\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "VedasStudent\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABwAAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-08T03:32:06.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\Srijal_BSc_CSIT\\6th Sem\\NET Centric Computing\\VedasStudent\\VedasStudent\\Program.cs",
+              "RelativeDocumentMoniker": "VedasStudent\\Program.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\Srijal_BSc_CSIT\\6th Sem\\NET Centric Computing\\VedasStudent\\VedasStudent\\Program.cs",
+              "RelativeToolTip": "VedasStudent\\Program.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T03:21:28.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\Srijal_BSc_CSIT\\6th Sem\\NET Centric Computing\\VedasStudent\\VedasStudent\\appsettings.json",
+              "RelativeDocumentMoniker": "VedasStudent\\appsettings.json",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\Srijal_BSc_CSIT\\6th Sem\\NET Centric Computing\\VedasStudent\\VedasStudent\\appsettings.json",
+              "RelativeToolTip": "VedasStudent\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-08T03:19:44.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ApplicationDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\Srijal_BSc_CSIT\\6th Sem\\NET Centric Computing\\VedasStudent\\VedasStudent\\Data\\ApplicationDBContext.cs",
+              "RelativeDocumentMoniker": "VedasStudent\\Data\\ApplicationDBContext.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\Srijal_BSc_CSIT\\6th Sem\\NET Centric Computing\\VedasStudent\\VedasStudent\\Data\\ApplicationDBContext.cs",
+              "RelativeToolTip": "VedasStudent\\Data\\ApplicationDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T03:11:25.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\Srijal_BSc_CSIT\\6th Sem\\NET Centric Computing\\VedasStudent\\VedasStudent\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "VedasStudent\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\Srijal_BSc_CSIT\\6th Sem\\NET Centric Computing\\VedasStudent\\VedasStudent\\Models\\Student.cs",
+              "RelativeToolTip": "VedasStudent\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T03:04:50.395Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

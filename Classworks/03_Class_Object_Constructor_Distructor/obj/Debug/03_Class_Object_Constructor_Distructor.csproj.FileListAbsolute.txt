@@ -1,0 +1,7 @@
+C:\Users\DELL\Desktop\Srijal_BSc_CSIT\6th Sem\NET Centric Computing\Classworks\03_Class_Object_Constructor_Distructor\obj\Debug\03_Class_Object_Constructor_Distructor.csproj.AssemblyReference.cache
+C:\Users\DELL\Desktop\Srijal_BSc_CSIT\6th Sem\NET Centric Computing\Classworks\03_Class_Object_Constructor_Distructor\obj\Debug\03_Class_Object_Constructor_Distructor.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\Srijal_BSc_CSIT\6th Sem\NET Centric Computing\Classworks\03_Class_Object_Constructor_Distructor\bin\Debug\03_Class_Object_Constructor_Distructor.exe.config
+C:\Users\DELL\Desktop\Srijal_BSc_CSIT\6th Sem\NET Centric Computing\Classworks\03_Class_Object_Constructor_Distructor\bin\Debug\03_Class_Object_Constructor_Distructor.exe
+C:\Users\DELL\Desktop\Srijal_BSc_CSIT\6th Sem\NET Centric Computing\Classworks\03_Class_Object_Constructor_Distructor\bin\Debug\03_Class_Object_Constructor_Distructor.pdb
+C:\Users\DELL\Desktop\Srijal_BSc_CSIT\6th Sem\NET Centric Computing\Classworks\03_Class_Object_Constructor_Distructor\obj\Debug\03_Class_Object_Constructor_Distructor.exe
+C:\Users\DELL\Desktop\Srijal_BSc_CSIT\6th Sem\NET Centric Computing\Classworks\03_Class_Object_Constructor_Distructor\obj\Debug\03_Class_Object_Constructor_Distructor.pdb

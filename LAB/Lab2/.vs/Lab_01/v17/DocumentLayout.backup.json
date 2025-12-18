@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\Desktop\\Srijal_BSc_CSIT\\6thSem\\NET Centric Computing\\LAB\\Lab2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{64E8EFC9-84BC-4826-BC19-AF8101A7BE42}|Lab_05\\Lab_05.csproj|c:\\users\\dell\\desktop\\srijal_bsc_csit\\6thsem\\net centric computing\\lab\\lab2\\lab_05\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64E8EFC9-84BC-4826-BC19-AF8101A7BE42}|Lab_05\\Lab_05.csproj|solutionrelative:lab_05\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64E8EFC9-84BC-4826-BC19-AF8101A7BE42}|Lab_05\\Lab_05.csproj|c:\\users\\dell\\desktop\\srijal_bsc_csit\\6thsem\\net centric computing\\lab\\lab2\\lab_05\\studentpart2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64E8EFC9-84BC-4826-BC19-AF8101A7BE42}|Lab_05\\Lab_05.csproj|solutionrelative:lab_05\\studentpart2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64E8EFC9-84BC-4826-BC19-AF8101A7BE42}|Lab_05\\Lab_05.csproj|c:\\users\\dell\\desktop\\srijal_bsc_csit\\6thsem\\net centric computing\\lab\\lab2\\lab_05\\studentpart1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64E8EFC9-84BC-4826-BC19-AF8101A7BE42}|Lab_05\\Lab_05.csproj|solutionrelative:lab_05\\studentpart1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentPart2.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\Srijal_BSc_CSIT\\6thSem\\NET Centric Computing\\LAB\\Lab2\\Lab_05\\StudentPart2.cs",
+              "RelativeDocumentMoniker": "Lab_05\\StudentPart2.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\Srijal_BSc_CSIT\\6thSem\\NET Centric Computing\\LAB\\Lab2\\Lab_05\\StudentPart2.cs",
+              "RelativeToolTip": "Lab_05\\StudentPart2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T11:45:54.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentPart1.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\Srijal_BSc_CSIT\\6thSem\\NET Centric Computing\\LAB\\Lab2\\Lab_05\\StudentPart1.cs",
+              "RelativeDocumentMoniker": "Lab_05\\StudentPart1.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\Srijal_BSc_CSIT\\6thSem\\NET Centric Computing\\LAB\\Lab2\\Lab_05\\StudentPart1.cs",
+              "RelativeToolTip": "Lab_05\\StudentPart1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T11:45:53.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\Srijal_BSc_CSIT\\6thSem\\NET Centric Computing\\LAB\\Lab2\\Lab_05\\Program.cs",
+              "RelativeDocumentMoniker": "Lab_05\\Program.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\Srijal_BSc_CSIT\\6thSem\\NET Centric Computing\\LAB\\Lab2\\Lab_05\\Program.cs",
+              "RelativeToolTip": "Lab_05\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T11:45:53.082Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+﻿@model IEnumerable<VedasStudent.Models.Student>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.stdName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.stdAddress)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.stdSemester)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.stdCollege)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.stdName)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.stdAddress)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.stdSemester)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.stdCollege)
+            </td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@item.Roll">Edit</a> |
+                <a asp-action="Details" asp-route-id="@item.Roll">Details</a> |
+                <a asp-action="Delete" asp-route-id="@item.Roll">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

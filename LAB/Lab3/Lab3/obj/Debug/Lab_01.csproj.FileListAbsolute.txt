@@ -1,0 +1,7 @@
+C:\Users\DELL\Desktop\Srijal_BSc_CSIT\6th Sem\NET Centric Computing\LAB\Lab3\Lab3\bin\Debug\Lab3.exe.config
+C:\Users\DELL\Desktop\Srijal_BSc_CSIT\6th Sem\NET Centric Computing\LAB\Lab3\Lab3\bin\Debug\Lab3.exe
+C:\Users\DELL\Desktop\Srijal_BSc_CSIT\6th Sem\NET Centric Computing\LAB\Lab3\Lab3\bin\Debug\Lab3.pdb
+C:\Users\DELL\Desktop\Srijal_BSc_CSIT\6th Sem\NET Centric Computing\LAB\Lab3\Lab3\obj\Debug\Lab_01.csproj.AssemblyReference.cache
+C:\Users\DELL\Desktop\Srijal_BSc_CSIT\6th Sem\NET Centric Computing\LAB\Lab3\Lab3\obj\Debug\Lab_01.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\Srijal_BSc_CSIT\6th Sem\NET Centric Computing\LAB\Lab3\Lab3\obj\Debug\Lab3.exe
+C:\Users\DELL\Desktop\Srijal_BSc_CSIT\6th Sem\NET Centric Computing\LAB\Lab3\Lab3\obj\Debug\Lab3.pdb

@@ -1,0 +1,43 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+<div class="video-background">
+    <video autoplay loop muted playsinline>
+        <source src="~/videos/background.mp4" type="video/mp4" />
+        Your browser does not support the video tag.
+    </video>
+    <div class="video-overlay"></div>
+</div>
+<div class="text-center">
+    <h1 class="display-4">Welcome</h1>
+    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+</div>
+<style>
+    .video-background {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100vh;
+        overflow: hidden;
+        z-index: -1;
+    }
+
+        .video-background video {
+            min-width: 100vw;
+            min-height: 100vh;
+            object-fit: cover;
+            width: 100vw;
+            height: 100vh;
+        }
+
+    .video-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100vh;
+        background: rgba(0,0,0,0.3); /* Optional: dark overlay */
+        z-index: 1;
+    }
+</style>

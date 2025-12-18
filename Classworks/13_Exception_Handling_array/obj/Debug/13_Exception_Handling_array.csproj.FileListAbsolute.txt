@@ -1,0 +1,7 @@
+C:\Users\DELL\Desktop\Srijal_BSc_CSIT\6th Sem\NET Centric Computing\Classworks\13_Exception_Handling_array\bin\Debug\13_Exception_Handling_array.exe.config
+C:\Users\DELL\Desktop\Srijal_BSc_CSIT\6th Sem\NET Centric Computing\Classworks\13_Exception_Handling_array\bin\Debug\13_Exception_Handling_array.exe
+C:\Users\DELL\Desktop\Srijal_BSc_CSIT\6th Sem\NET Centric Computing\Classworks\13_Exception_Handling_array\bin\Debug\13_Exception_Handling_array.pdb
+C:\Users\DELL\Desktop\Srijal_BSc_CSIT\6th Sem\NET Centric Computing\Classworks\13_Exception_Handling_array\obj\Debug\13_Exception_Handling_array.csproj.AssemblyReference.cache
+C:\Users\DELL\Desktop\Srijal_BSc_CSIT\6th Sem\NET Centric Computing\Classworks\13_Exception_Handling_array\obj\Debug\13_Exception_Handling_array.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\Srijal_BSc_CSIT\6th Sem\NET Centric Computing\Classworks\13_Exception_Handling_array\obj\Debug\13_Exception_Handling_array.exe
+C:\Users\DELL\Desktop\Srijal_BSc_CSIT\6th Sem\NET Centric Computing\Classworks\13_Exception_Handling_array\obj\Debug\13_Exception_Handling_array.pdb

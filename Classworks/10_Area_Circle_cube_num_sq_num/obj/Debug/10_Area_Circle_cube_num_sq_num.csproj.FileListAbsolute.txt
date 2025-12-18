@@ -1,0 +1,7 @@
+C:\Users\DELL\Desktop\Srijal_BSc_CSIT\6th Sem\NET Centric Computing\Classworks\10_Area_Circle_cube_num_sq_num\bin\Debug\10_Area_Circle_cube_num_sq_num.exe.config
+C:\Users\DELL\Desktop\Srijal_BSc_CSIT\6th Sem\NET Centric Computing\Classworks\10_Area_Circle_cube_num_sq_num\bin\Debug\10_Area_Circle_cube_num_sq_num.exe
+C:\Users\DELL\Desktop\Srijal_BSc_CSIT\6th Sem\NET Centric Computing\Classworks\10_Area_Circle_cube_num_sq_num\bin\Debug\10_Area_Circle_cube_num_sq_num.pdb
+C:\Users\DELL\Desktop\Srijal_BSc_CSIT\6th Sem\NET Centric Computing\Classworks\10_Area_Circle_cube_num_sq_num\obj\Debug\10_Area_Circle_cube_num_sq_num.csproj.AssemblyReference.cache
+C:\Users\DELL\Desktop\Srijal_BSc_CSIT\6th Sem\NET Centric Computing\Classworks\10_Area_Circle_cube_num_sq_num\obj\Debug\10_Area_Circle_cube_num_sq_num.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\Srijal_BSc_CSIT\6th Sem\NET Centric Computing\Classworks\10_Area_Circle_cube_num_sq_num\obj\Debug\10_Area_Circle_cube_num_sq_num.exe
+C:\Users\DELL\Desktop\Srijal_BSc_CSIT\6th Sem\NET Centric Computing\Classworks\10_Area_Circle_cube_num_sq_num\obj\Debug\10_Area_Circle_cube_num_sq_num.pdb

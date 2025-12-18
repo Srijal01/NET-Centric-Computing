@@ -1,0 +1,7 @@
+C:\Users\DELL\Desktop\Srijal_BSc_CSIT\6th Sem\NET Centric Computing\Classworks\09_Deligates\bin\Debug\09_Deligates.exe.config
+C:\Users\DELL\Desktop\Srijal_BSc_CSIT\6th Sem\NET Centric Computing\Classworks\09_Deligates\bin\Debug\09_Deligates.exe
+C:\Users\DELL\Desktop\Srijal_BSc_CSIT\6th Sem\NET Centric Computing\Classworks\09_Deligates\bin\Debug\09_Deligates.pdb
+C:\Users\DELL\Desktop\Srijal_BSc_CSIT\6th Sem\NET Centric Computing\Classworks\09_Deligates\obj\Debug\09_Deligates.csproj.AssemblyReference.cache
+C:\Users\DELL\Desktop\Srijal_BSc_CSIT\6th Sem\NET Centric Computing\Classworks\09_Deligates\obj\Debug\09_Deligates.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\Srijal_BSc_CSIT\6th Sem\NET Centric Computing\Classworks\09_Deligates\obj\Debug\09_Deligates.exe
+C:\Users\DELL\Desktop\Srijal_BSc_CSIT\6th Sem\NET Centric Computing\Classworks\09_Deligates\obj\Debug\09_Deligates.pdb

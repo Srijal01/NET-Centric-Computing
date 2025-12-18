@@ -1,0 +1,48 @@
+﻿@model MyProject_Code_First_Approach.Models.College
+
+@{
+    ViewData["Title"] = "Create";
+}
+
+<h1>Create</h1>
+
+<h4>College</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Create">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <label asp-for="College_Name" class="control-label"></label>
+                <input asp-for="College_Name" class="form-control" />
+                <span asp-validation-for="College_Name" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="College_Address" class="control-label"></label>
+                <input asp-for="College_Address" class="form-control" />
+                <span asp-validation-for="College_Address" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Colege_Phone" class="control-label"></label>
+                <input asp-for="Colege_Phone" class="form-control" />
+                <span asp-validation-for="Colege_Phone" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Colege_Courses" class="control-label"></label>
+                <input asp-for="Colege_Courses" class="form-control" />
+                <span asp-validation-for="Colege_Courses" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

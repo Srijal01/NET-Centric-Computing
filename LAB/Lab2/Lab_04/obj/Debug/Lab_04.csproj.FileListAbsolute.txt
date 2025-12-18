@@ -1,0 +1,2 @@
+C:\Users\DELL\Desktop\Srijal_BSc_CSIT\6th Sem\NET Centric Computing\LAB\Lab2\Lab_04\obj\Debug\Lab_04.csproj.AssemblyReference.cache
+C:\Users\DELL\Desktop\Srijal_BSc_CSIT\6th Sem\NET Centric Computing\LAB\Lab2\Lab_04\obj\Debug\Lab_04.csproj.CoreCompileInputs.cache

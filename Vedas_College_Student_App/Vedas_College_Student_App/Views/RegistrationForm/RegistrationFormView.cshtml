@@ -1,0 +1,57 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+<h1>Today's Date: @DateTime.Now</h1>
+@{
+    String a = "Srijal";
+}
+@for (int i = 0; i < 5; i ++)
+{
+    <h4>@a</h4>
+}
+@{
+    int n = 1;
+}
+@for(int i = 1; i <= 100; i ++)
+{
+    if(i % 2 == 0)
+    {
+        <h4 style="color: red">Even: @i</h4>
+    }
+    else
+    {
+        <h4 style="color: green">Odd: @i</h4>
+    }
+}
+
+Name: @Html.TextBox("Name");
+
+<form>
+    <div class="mb-3">
+        <label for="exampleInputEmail1" class="form-label">Email address</label>
+        <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+        <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+    </div>
+    <div class="mb-3">
+        <label for="exampleInputPassword1" class="form-label">Password</label>
+        <input type="password" class="form-control" id="exampleInputPassword1">
+    </div>
+    <div class="mb-3 form-check">
+        <input type="checkbox" class="form-check-input" id="exampleCheck1">
+        <label class="form-check-label" for="exampleCheck1">Check me out</label>
+    </div>
+    <button type="submit" class="btn btn-primary">Submit</button>
+</form>
+
+@model Vedas
+<form method="post">
+    <label>Username: </label>
+    <input type="text" id="username" asp-for="Username"/>
+    <span asp-validation-for="Username"></span>
+    <label>Password: </label>
+    <input type="text" id="password" asp-for="Password" />
+    <span asp-validation-for="Password"></span>
+    <button type="submit" value="Submit">Submit</button>
+</form>

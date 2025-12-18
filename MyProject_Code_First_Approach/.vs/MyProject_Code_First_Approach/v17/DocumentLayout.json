@@ -1,0 +1,133 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\Desktop\\Srijal_BSc_CSIT\\6th Sem\\NET Centric Computing\\MyProject_Code_First_Approach\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D0831EF7-798E-4DEA-AA8D-AA680096D040}|MyProject_Code_First_Approach\\MyProject_Code_First_Approach.csproj|c:\\users\\dell\\desktop\\srijal_bsc_csit\\6th sem\\net centric computing\\myproject_code_first_approach\\myproject_code_first_approach\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{D0831EF7-798E-4DEA-AA8D-AA680096D040}|MyProject_Code_First_Approach\\MyProject_Code_First_Approach.csproj|solutionrelative:myproject_code_first_approach\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0831EF7-798E-4DEA-AA8D-AA680096D040}|MyProject_Code_First_Approach\\MyProject_Code_First_Approach.csproj|c:\\users\\dell\\desktop\\srijal_bsc_csit\\6th sem\\net centric computing\\myproject_code_first_approach\\myproject_code_first_approach\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0831EF7-798E-4DEA-AA8D-AA680096D040}|MyProject_Code_First_Approach\\MyProject_Code_First_Approach.csproj|solutionrelative:myproject_code_first_approach\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0831EF7-798E-4DEA-AA8D-AA680096D040}|MyProject_Code_First_Approach\\MyProject_Code_First_Approach.csproj|c:\\users\\dell\\desktop\\srijal_bsc_csit\\6th sem\\net centric computing\\myproject_code_first_approach\\myproject_code_first_approach\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0831EF7-798E-4DEA-AA8D-AA680096D040}|MyProject_Code_First_Approach\\MyProject_Code_First_Approach.csproj|solutionrelative:myproject_code_first_approach\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0831EF7-798E-4DEA-AA8D-AA680096D040}|MyProject_Code_First_Approach\\MyProject_Code_First_Approach.csproj|c:\\users\\dell\\desktop\\srijal_bsc_csit\\6th sem\\net centric computing\\myproject_code_first_approach\\myproject_code_first_approach\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0831EF7-798E-4DEA-AA8D-AA680096D040}|MyProject_Code_First_Approach\\MyProject_Code_First_Approach.csproj|solutionrelative:myproject_code_first_approach\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0831EF7-798E-4DEA-AA8D-AA680096D040}|MyProject_Code_First_Approach\\MyProject_Code_First_Approach.csproj|c:\\users\\dell\\desktop\\srijal_bsc_csit\\6th sem\\net centric computing\\myproject_code_first_approach\\myproject_code_first_approach\\controllers\\collegescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0831EF7-798E-4DEA-AA8D-AA680096D040}|MyProject_Code_First_Approach\\MyProject_Code_First_Approach.csproj|solutionrelative:myproject_code_first_approach\\controllers\\collegescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0831EF7-798E-4DEA-AA8D-AA680096D040}|MyProject_Code_First_Approach\\MyProject_Code_First_Approach.csproj|c:\\users\\dell\\desktop\\srijal_bsc_csit\\6th sem\\net centric computing\\myproject_code_first_approach\\myproject_code_first_approach\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0831EF7-798E-4DEA-AA8D-AA680096D040}|MyProject_Code_First_Approach\\MyProject_Code_First_Approach.csproj|solutionrelative:myproject_code_first_approach\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0831EF7-798E-4DEA-AA8D-AA680096D040}|MyProject_Code_First_Approach\\MyProject_Code_First_Approach.csproj|c:\\users\\dell\\desktop\\srijal_bsc_csit\\6th sem\\net centric computing\\myproject_code_first_approach\\myproject_code_first_approach\\migrations\\20250822030159_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0831EF7-798E-4DEA-AA8D-AA680096D040}|MyProject_Code_First_Approach\\MyProject_Code_First_Approach.csproj|solutionrelative:myproject_code_first_approach\\migrations\\20250822030159_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\Srijal_BSc_CSIT\\6th Sem\\NET Centric Computing\\MyProject_Code_First_Approach\\MyProject_Code_First_Approach\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "MyProject_Code_First_Approach\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\Srijal_BSc_CSIT\\6th Sem\\NET Centric Computing\\MyProject_Code_First_Approach\\MyProject_Code_First_Approach\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "MyProject_Code_First_Approach\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-22T03:12:40.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\Srijal_BSc_CSIT\\6th Sem\\NET Centric Computing\\MyProject_Code_First_Approach\\MyProject_Code_First_Approach\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "MyProject_Code_First_Approach\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\Srijal_BSc_CSIT\\6th Sem\\NET Centric Computing\\MyProject_Code_First_Approach\\MyProject_Code_First_Approach\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "MyProject_Code_First_Approach\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-22T03:12:11.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\Srijal_BSc_CSIT\\6th Sem\\NET Centric Computing\\MyProject_Code_First_Approach\\MyProject_Code_First_Approach\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "MyProject_Code_First_Approach\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\Srijal_BSc_CSIT\\6th Sem\\NET Centric Computing\\MyProject_Code_First_Approach\\MyProject_Code_First_Approach\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "MyProject_Code_First_Approach\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-22T03:12:08.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\Srijal_BSc_CSIT\\6th Sem\\NET Centric Computing\\MyProject_Code_First_Approach\\MyProject_Code_First_Approach\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "MyProject_Code_First_Approach\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\Srijal_BSc_CSIT\\6th Sem\\NET Centric Computing\\MyProject_Code_First_Approach\\MyProject_Code_First_Approach\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "MyProject_Code_First_Approach\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABwAAABxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-22T03:07:13.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20250822030159_First.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\Srijal_BSc_CSIT\\6th Sem\\NET Centric Computing\\MyProject_Code_First_Approach\\MyProject_Code_First_Approach\\Migrations\\20250822030159_First.cs",
+              "RelativeDocumentMoniker": "MyProject_Code_First_Approach\\Migrations\\20250822030159_First.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\Srijal_BSc_CSIT\\6th Sem\\NET Centric Computing\\MyProject_Code_First_Approach\\MyProject_Code_First_Approach\\Migrations\\20250822030159_First.cs",
+              "RelativeToolTip": "MyProject_Code_First_Approach\\Migrations\\20250822030159_First.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T03:01:59.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CollegesController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\Srijal_BSc_CSIT\\6th Sem\\NET Centric Computing\\MyProject_Code_First_Approach\\MyProject_Code_First_Approach\\Controllers\\CollegesController.cs",
+              "RelativeDocumentMoniker": "MyProject_Code_First_Approach\\Controllers\\CollegesController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\Srijal_BSc_CSIT\\6th Sem\\NET Centric Computing\\MyProject_Code_First_Approach\\MyProject_Code_First_Approach\\Controllers\\CollegesController.cs",
+              "RelativeToolTip": "MyProject_Code_First_Approach\\Controllers\\CollegesController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwBwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T03:00:22.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\Srijal_BSc_CSIT\\6th Sem\\NET Centric Computing\\MyProject_Code_First_Approach\\MyProject_Code_First_Approach\\Program.cs",
+              "RelativeDocumentMoniker": "MyProject_Code_First_Approach\\Program.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\Srijal_BSc_CSIT\\6th Sem\\NET Centric Computing\\MyProject_Code_First_Approach\\MyProject_Code_First_Approach\\Program.cs",
+              "RelativeToolTip": "MyProject_Code_First_Approach\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T02:55:26.591Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

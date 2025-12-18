@@ -1,0 +1,7 @@
+C:\Users\DELL\Desktop\Srijal_BSc_CSIT\6th Sem\NET Centric Computing\Classworks\05_Polymorphism\bin\Debug\05_Polymorphism.exe.config
+C:\Users\DELL\Desktop\Srijal_BSc_CSIT\6th Sem\NET Centric Computing\Classworks\05_Polymorphism\bin\Debug\05_Polymorphism.exe
+C:\Users\DELL\Desktop\Srijal_BSc_CSIT\6th Sem\NET Centric Computing\Classworks\05_Polymorphism\bin\Debug\05_Polymorphism.pdb
+C:\Users\DELL\Desktop\Srijal_BSc_CSIT\6th Sem\NET Centric Computing\Classworks\05_Polymorphism\obj\Debug\05_Polymorphism.csproj.AssemblyReference.cache
+C:\Users\DELL\Desktop\Srijal_BSc_CSIT\6th Sem\NET Centric Computing\Classworks\05_Polymorphism\obj\Debug\05_Polymorphism.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\Srijal_BSc_CSIT\6th Sem\NET Centric Computing\Classworks\05_Polymorphism\obj\Debug\05_Polymorphism.exe
+C:\Users\DELL\Desktop\Srijal_BSc_CSIT\6th Sem\NET Centric Computing\Classworks\05_Polymorphism\obj\Debug\05_Polymorphism.pdb
